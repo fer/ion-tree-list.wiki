@@ -4,3 +4,4 @@ Welcome to the ion-tree-list wiki!
 - [ionic-sorter](http://blog.scottlogic.com/alee/assets/ionic-sorter/new/js/sortable.js)
 - [ng-directive-componentization-composition](https://www.airpair.com/angularjs/posts/ng-directive-componentization-composition)
 - [http://blog.scottlogic.com/2014/11/25/ionic-sorter.html](http://blog.scottlogic.com/2014/11/25/ionic-sorter.html)
+- [testing](https://github.com/vojtajina/ng-directive-testing)
